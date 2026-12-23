@@ -1,7 +1,7 @@
 "use client";
 
 import { ChangeEvent, DragEvent, useRef, useState } from "react";
-import { ArrowRight, Check, ImagePlus, Search, ShieldCheck, Sparkles, Upload, X } from "lucide-react";
+import { ArrowRight, Check, ImagePlus, ShieldCheck, Sparkles, Upload } from "lucide-react";
 
 export default function Home() {
   const inputRef = useRef<HTMLInputElement>(null);
