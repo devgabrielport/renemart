@@ -41,3 +41,12 @@ Copy `.env.example` to `.env.local` and fill in credentials locally. Never commi
 - Shipping is quoted separately by Anetra.
 - Cash App payment is not automatically verified by a redirect or screenshot. Payment status must remain pending until Anetra verifies receipt.
 - No admin dashboard is part of this project.
+
+## Supabase setup
+1. Create a Supabase project.
+2. Apply `supabase/migrations/0001_initial_schema.sql` in the Supabase SQL editor or through the Supabase CLI.
+3. Copy the project URL and service role key into your local `.env.local` file.
+4. Keep the service role key server-side only. The database tables and storage buckets intentionally have no public access policies.
+
+## Current status
+The initial database schema is committed. The customer-facing upload is currently a local browser preview only. AI recognition, supplier verification, order creation, payment-proof uploads and WhatsApp delivery still need their server routes and provider credentials before they can be used in production.
